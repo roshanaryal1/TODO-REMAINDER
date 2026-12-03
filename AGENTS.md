@@ -24,7 +24,7 @@ instruction from the repository owner overrides both.
 | Test (root) | `npm test` |
 | Build (root) | `npm run build` |
 | Start (root) | `npm start` |
-| Markdown | `npx -y markdownlint-cli "**/*.md" --ignore node_modules` |
+| Markdown (only the files you changed) | `npx -y markdownlint-cli --disable MD013 -- FILE.md` |
 
 ## Making changes
 
